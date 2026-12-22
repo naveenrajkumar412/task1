@@ -1,0 +1,437 @@
+/* ==============================
+   1. GENERAL SETTINGS
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6fb;
+    color: #263247;
+    line-height: 1.6;
+}
+
+
+/* ==============================
+   2. HEADER
+============================== */
+
+.header {
+    background-color: #ffffff;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e5e9f0;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    width: 45px;
+    height: 45px;
+    background-color: #4263eb;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+    border-radius: 12px;
+}
+
+.brand h1 {
+    font-size: 23px;
+    color: #263859;
+}
+
+.brand p {
+    font-size: 12px;
+    color: #888;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.status {
+    color: #168653;
+    font-size: 13px;
+    background-color: #e7f8ef;
+    padding: 8px 12px;
+    border-radius: 20px;
+}
+
+.avatar {
+    width: 38px;
+    height: 38px;
+    background-color: #4263eb;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+
+/* ==============================
+   3. MAIN CONTAINER
+============================== */
+
+.container {
+    max-width: 1250px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+
+/* ==============================
+   4. WELCOME SECTION
+============================== */
+
+.welcome {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.eyebrow {
+    color: #4263eb;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.welcome h2 {
+    font-size: 30px;
+    margin: 8px 0;
+    color: #263859;
+}
+
+.subtitle {
+    color: #7a8495;
+    font-size: 14px;
+}
+
+.date-box {
+    background-color: white;
+    padding: 15px 22px;
+    border-radius: 10px;
+    border: 1px solid #e5e9f0;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.date-box span {
+    font-size: 11px;
+    color: #888;
+    letter-spacing: 1px;
+}
+
+.date-box strong {
+    font-size: 15px;
+    color: #263859;
+}
+
+
+/* ==============================
+   5. ADD TASK SECTION
+============================== */
+
+.add-section {
+    background-color: white;
+    padding: 22px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    border: 1px solid #e5e9f0;
+}
+
+.add-section h3 {
+    font-size: 17px;
+    margin-bottom: 18px;
+    color: #263859;
+}
+
+
+/* ==============================
+   6. TASK FORM
+============================== */
+
+.task-form {
+    display: flex;
+    gap: 12px;
+}
+
+.task-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #dce1eb;
+    border-radius: 7px;
+    font-size: 14px;
+    outline: none;
+}
+
+.task-form input:focus {
+    border-color: #4263eb;
+}
+
+.task-form select {
+    padding: 13px;
+    border: 1px solid #dce1eb;
+    border-radius: 7px;
+    background-color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.task-form button {
+    background-color: #4263eb;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 7px;
+    font-size: 14px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.task-form button:hover {
+    background-color: #304fc5;
+}
+
+
+/* ==============================
+   7. KANBAN BOARD
+============================== */
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+
+/* ==============================
+   8. COLUMN DESIGN
+============================== */
+
+.column {
+    background-color: #edf1f8;
+    padding: 18px;
+    border-radius: 12px;
+    min-height: 300px;
+}
+
+.column-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #dce2ec;
+}
+
+.column-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.column-title h3 {
+    font-size: 16px;
+    color: #263859;
+}
+
+.count {
+    background-color: white;
+    padding: 4px 11px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* ==============================
+   9. COLUMN DOTS
+============================== */
+
+.dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.blue {
+    background-color: #4263eb;
+}
+
+.orange {
+    background-color: #f59e0b;
+}
+
+.green {
+    background-color: #16a36a;
+}
+
+
+/* ==============================
+   10. TASK CARDS
+============================== */
+
+.task-card {
+    background-color: white;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: 1px solid #e5e9f0;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.task-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Task Title */
+
+.task-title {
+    font-size: 17px;
+    color: #263859;
+    margin: 12px 0;
+}
+
+
+/* Task Description */
+
+.task-card p {
+    font-size: 13px;
+    color: #7a8495;
+    margin-bottom: 15px;
+}
+
+
+/* ==============================
+   11. PRIORITY LABELS
+============================== */
+
+.priority {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+.priority-high {
+    background-color: #ffe4e4;
+    color: #d62828;
+}
+
+.priority-medium {
+    background-color: #fff1d6;
+    color: #b7791f;
+}
+
+.priority-low {
+    background-color: #dcfce7;
+    color: #168653;
+}
+
+
+/* ==============================
+   12. TASK FOOTER
+============================== */
+
+.task-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 12px;
+    border-top: 1px solid #edf0f5;
+    font-size: 11px;
+    color: #7a8495;
+}
+
+
+/* ==============================
+   13. FOOTER
+============================== */
+
+.footer {
+    text-align: center;
+    margin-top: 35px;
+    padding: 20px;
+    color: #8a94a5;
+    font-size: 12px;
+}
+
+.footer p {
+    margin-bottom: 5px;
+}
+
+
+/* ==============================
+   14. RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 700px) {
+
+    .header {
+        padding: 15px;
+    }
+
+    .status {
+        display: none;
+    }
+
+    .container {
+        padding: 20px 12px;
+    }
+
+    .welcome {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .welcome h2 {
+        font-size: 25px;
+    }
+
+    .date-box {
+        width: 100%;
+    }
+
+    .task-form {
+        flex-direction: column;
+    }
+
+    .task-form input,
+    .task-form select,
+    .task-form button {
+        width: 100%;
+    }
+
+    .board {
+        grid-template-columns: 1fr;
+    }
+
+}
