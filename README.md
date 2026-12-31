@@ -76,7 +76,7 @@ and due date.
 - Store tasks using local storage.
 
 ## Developer
-Name: Your Name
+Name: Naveen.R
 
 ## Internship
 SkillMe - Remote Web Development Internship
