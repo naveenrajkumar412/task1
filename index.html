@@ -1,68 +1,65 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TaskFlow - Kanban Board</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskFlow | Kanban Board</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">T</span><div><h1>TaskFlow</h1><p>Plan it. Do it. Finish it.</p></div></div>
+    <div class="top-actions">
+      <span class="save-status" id="saveStatus">All changes saved</span>
+      <button class="btn btn-outline" id="importBtn" type="button">↓ Import sample tasks</button>
+    </div>
+  </header>
 
-    <header class="header">
-        <div>
-            <h1>🚀 TaskFlow</h1>
-            <p>Collaborative Sprint & Kanban Workspace</p>
-        </div>
-    </header>
+  <main class="container">
+    <section class="intro">
+      <div>
+        <p class="eyebrow">YOUR WORKSPACE</p>
+        <h2>Keep your work moving.</h2>
+        <p class="subtext">Add tasks, move them through your workflow, and keep everything saved.</p>
+      </div>
+      <div class="summary"><span class="summary-icon">✓</span><div><strong id="totalCount">0</strong><small>Total tasks</small></div></div>
+    </section>
 
-    <main class="container">
+    <section class="toolbar">
+      <form id="taskForm" class="add-form">
+        <input id="taskTitle" type="text" placeholder="What needs to get done?" maxlength="120" aria-label="Task title" required />
+        <select id="taskPriority" aria-label="Task priority">
+          <option value="medium">Medium priority</option>
+          <option value="high">High priority</option>
+          <option value="low">Low priority</option>
+        </select>
+        <button class="btn btn-primary" type="submit">＋ Add task</button>
+      </form>
+      <div class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Search tasks..." aria-label="Search tasks" /></div>
+    </section>
 
-        <section class="add-section">
-            <h2>Add New Task</h2>
+    <p id="message" class="message" role="status" aria-live="polite"></p>
 
-            <form id="task-form">
-                <input
-                    type="text"
-                    id="task-input"
-                    placeholder="Enter your task..."
-                    required
-                >
+    <section class="board" id="board">
+      <div class="column" data-status="todo">
+        <div class="column-heading"><div><span class="dot dot-todo"></span><h3>To Do</h3></div><span class="count" id="count-todo">0</span></div>
+        <div class="task-list" id="list-todo"></div>
+        <p class="empty-state" id="empty-todo">Nothing here yet. Add a task to get started.</p>
+      </div>
+      <div class="column" data-status="doing">
+        <div class="column-heading"><div><span class="dot dot-doing"></span><h3>In Progress</h3></div><span class="count" id="count-doing">0</span></div>
+        <div class="task-list" id="list-doing"></div>
+        <p class="empty-state" id="empty-doing">Tasks you start will appear here.</p>
+      </div>
+      <div class="column" data-status="done">
+        <div class="column-heading"><div><span class="dot dot-done"></span><h3>Done</h3></div><span class="count" id="count-done">0</span></div>
+        <div class="task-list" id="list-done"></div>
+        <p class="empty-state" id="empty-done">Completed tasks will appear here.</p>
+      </div>
+    </section>
 
-                <select id="priority-input">
-                    <option value="low">Low Priority</option>
-                    <option value="medium" selected>Medium Priority</option>
-                    <option value="high">High Priority</option>
-                </select>
-
-                <button type="submit">+ Add Task</button>
-            </form>
-        </section>
-
-        <section class="board">
-
-            <div class="column" data-status="todo">
-                <h2>📝 To Do <span class="task-count">0</span></h2>
-                <div class="task-list"></div>
-            </div>
-
-            <div class="column" data-status="doing">
-                <h2>⚡ In Progress <span class="task-count">0</span></h2>
-                <div class="task-list"></div>
-            </div>
-
-            <div class="column" data-status="done">
-                <h2>✅ Done <span class="task-count">0</span></h2>
-                <div class="task-list"></div>
-            </div>
-
-        </section>
-
-        <footer>
-            <p>TaskFlow © 2026 | Manage Your Tasks Easily</p>
-        </footer>
-
-    </main>
-
-    <script src="script.js"></script>
+    <footer><span>TaskFlow Kanban Workspace</span><span>Your tasks are saved in this browser.</span></footer>
+  </main>
+  <script src="script.js"></script>
 </body>
 </html>
